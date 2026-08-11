@@ -1,4 +1,4 @@
-# Movie Ticket Booking System
+# MOVIE TICKET BOOKING SYSTEM
 
 A robust console-based Python application designed to manage user authentication, movie listings, seat availability, and ticket bookings, complete with persistent JSON storage and automated CI/CD testing.
 
