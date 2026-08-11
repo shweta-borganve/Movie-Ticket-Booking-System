@@ -25,5 +25,4 @@ jobs:
         pip install pytest
 
     - name: Run pytest
-      run: pytest
-      working-directory: Movie-Ticket-Booking-System 
+      run: pytest 
